@@ -1,0 +1,1 @@
+This webapp is for my friends business, so he can reach more people and automate some processes.
