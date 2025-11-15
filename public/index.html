@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solstice Billiards - Premium Pool Tables & Accessories</title>
-    <meta name="description" content="Discover premium billiards equipment and accessories at Solstice Billiards">
+    <title>Discover premium chinese pool tables with Solstice Billiards</title>
+    <meta name="description" content="Discover premium chinese pool tables with Solstice Billiards">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,11 +13,16 @@
         <div class="container">
             <div class="nav-brand">Solstice Billiards</div>
             <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" data-translate="nav_home">Home</a></li>
+                <li><a href="#tables" data-translate="nav_tables">Tables</a></li>
+                <li><a href="#products" data-translate="nav_products">Products</a></li>
+                <li><a href="#about" data-translate="nav_about">About</a></li>
+                <li><a href="#contact" data-translate="nav_contact">Contact</a></li>
             </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="zh">zh</button>
+            </div>
             <button class="mobile-menu-toggle" aria-label="Toggle menu">
                 <span></span>
                 <span></span>
@@ -26,42 +31,57 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Header Section -->
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Elevate Your Game</h1>
-                <p class="hero-subtitle">Premium billiards equipment for players who demand excellence</p>
-                <button class="cta-button">Explore Collection</button>
+                <h1 class="hero-title" data-translate="hero_title">Elevate Your Game</h1>
+                <p class="hero-subtitle" data-translate="hero_subtitle">Premium pool tables for players who demand excellence</p>
+            </div>
+        </div>
+    </section>
+    <section id="tables" class="tables">
+        <div class="container">
+            <h2 class="section-title" data-translate="nav_home">Our Tables</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <div class="placeholder-image">Expensive table picture</div>
+                    </div>
+                    <h3 data-translate="table1_header">Brand of the table</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <div class="placeholder-image">Cheaper table picture</div>
+                    </div>
+                    <h3 data-translate="table2_header">2x cheaper table brand</h3>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
-    <section id="products" class="products">
+    <!-- Services Section -->
+    <section id="Services" class="Services">
         <div class="container">
-            <h2 class="section-title">Our Products</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-image">
-                        <div class="placeholder-image">Pool Tables</div>
+            <h2 class="section-title" data-translate="services_title">Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <div class="placeholder-image">Re-tipping picture</div>
                     </div>
-                    <h3>Pool Tables</h3>
-                    <p>Professional-grade tables for home and commercial use</p>
+                    <h3 data-translate="service1_header">Professional re-tipping on site</h3>
                 </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <div class="placeholder-image">Cues</div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <div class="placeholder-image">Tournaments picture</div>
                     </div>
-                    <h3>Premium Cues</h3>
-                    <p>Handcrafted cues designed for precision and style</p>
+                    <h3 data-translate="service2_header">Monthly tournaments with prize money</h3>
                 </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <div class="placeholder-image">Accessories</div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <div class="placeholder-image">Mahjong private room pictures</div>
                     </div>
-                    <h3>Accessories</h3>
-                    <p>Everything you need for the perfect game</p>
+                    <h3 data-translate="service3_header">Mahjong private rooms</h3>
                 </div>
             </div>
         </div>
@@ -70,11 +90,10 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2 class="section-title">About Solstice Billiards</h2>
-            <p class="about-text">
-                At Solstice Billiards, we're passionate about bringing the finest billiards equipment 
-                to players of all skill levels. With decades of experience and a commitment to quality, 
-                we've become a trusted name in the billiards community.
+            <h2 class="section-title" data-translate="about_title">About Solstice Billiards</h2>
+            <p class="about-text" data-translate="about_text">
+                At Solstice Billiards, we're passionate about bringing the joys of chinese pool to Leeds. 
+                We are a local pool hall right in the middle of Leeds city center, and we have the best tables this side of China.
             </p>
         </div>
     </section>
@@ -82,12 +101,12 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title" data-translate="contact_title">Get In Touch</h2>
             <form class="contact-form">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea placeholder="Your Message" rows="5" required></textarea>
-                <button type="submit" class="submit-button">Send Message</button>
+                <input type="text" data-translate-placeholder="form_name" placeholder="Your Name" required data-translate="nav_home">
+                <input type="email" data-translate-placeholder="form_email" placeholder="Your Email" required>
+                <textarea data-translate-placeholder="form_message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-button" data-translate="form_submit">Send Message</button>
             </form>
         </div>
     </section>
@@ -95,7 +114,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Solstice Billiards. All rights reserved.</p>
+            <p data-translate="footer_text">&copy; 2025 Solstice Billiards. All rights reserved.</p>
         </div>
     </footer>
 
